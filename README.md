@@ -7,7 +7,6 @@ Code for two image-analysis experiments from the paper:
 | [`HCRQuantification/`](HCRQuantification) | Fraction of cardiomyocytes that are also positive for an HCR probe (wt1b), from 3D confocal stacks |
 | [`WoundResponse/`](WoundResponse) | Reporter fluorescence as a function of distance from the wound, over a 3–10 dpi time course |
 
-> **Citation:** _TODO: add the paper title, authors, journal and DOI._
 
 Both analyses are semi-manual: a napari viewer is used for annotation or threshold picking, and Jupyter notebooks do the measurement and plotting. The files in each folder are lettered in the order they are run.
 
