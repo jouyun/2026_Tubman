@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tubman-2026-image-analysis"
+version = "0.1.0"
+description = "Image analysis scripts and notebooks for HCR spot quantification and wound-response intensity profiling"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    # Viewer / annotation GUIs
+    "napari[pyqt6]>=0.7",
+    "magicgui>=0.10",
+    # Image I/O
+    "czifile>=2019.7.2.3",
+    "pylibCZIrw>=6.1",
+    "tifffile>=2026.3.3",
+    "imagecodecs>=2026.3.6",
+    # Image processing and analysis
+    "numpy>=2.0",
+    "scipy>=1.15",
+    "scikit-image>=0.26",
+    "opencv-python-headless>=4.10",
+    "dask>=2025.1",
+    "pandas>=2.2",
+    # Segmentation (HCRQuantification only). The "cpdino" model needs cellpose >= 4.2.
+    # Install a CUDA build of torch first if you want GPU inference; see README.
+    "cellpose>=4.2",
+    # Plots and notebooks
+    "plotly>=6.0",
+    "anywidget>=0.9",
+    "ipywidgets>=8.1",
+    "ipykernel>=6.29",
+    "jupyterlab>=4.2",
+]
+
+# This repository holds scripts and notebooks, not an importable package.
+# An empty module list lets `pip install .` install the dependencies only.
+[tool.setuptools]
+py-modules = []
